@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário escolar · Etec SJC</title>
+<!-- Fonte (Google Fonts) -->
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<!-- Bootstrap 3.2.0 (CSS) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.2.0/css/bootstrap.min.css">
+<!-- Nosso CSS: cores, cards, capa, calendário... -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ================================================================
+  PÁGINA: Calendário  (calendario.html)
+  ORDEM: topo > menu > faixa de título > conteúdo > rodapé > barra de abas (celular)
+  O QUE EDITAR AQUI: dias e eventos → GRADE DO MÊS (cada <td> é um dia) | lista à direita → LISTA LATERAL
+  Procure os comentários com "===== NOME =====" para achar cada bloco.
+  Estilos (cores, tamanhos) ficam no style.css, não aqui.
+================================================================ -->
+
+<!-- ===== TOPO: faixa fina azul escuro acima do menu ===== -->
+<div class="topo"><div class="container">Centro Paula Souza · Governo do Estado de São Paulo<span class="pull-right hidden-xs">Protótipo V1.0</span></div></div>
+
+<!-- ===== MENU DE NAVEGAÇÃO: logo + links entre as páginas (repetido em todas as páginas) ===== -->
+<nav class="navbar navbar-default"><div class="container">
+ <div class="navbar-header">
+  <!-- Logo e nome da escola -->
+  <a class="navbar-brand" href="index.html"><span class="logo">E</span><span class="marca"><b>Etec SJC</b><small>Profª Ilza Nascimento Pintus</small></span></a>
+ </div>
+ <div class="navbar-collapse"><ul class="nav navbar-nav">
+  <li><a href="index.html">Início</a></li>
+  <li><a href="mural.html">Mural</a></li>
+  <li class="active"><a href="calendario.html">Calendário</a></li>
+  <li><a href="cursos.html">Cursos</a></li>
+  <li><a href="enquete.html">Enquete</a></li>
+  <li><a href="feedback.html">Feedback</a></li>
+  <li><a href="secretaria.html">Secretaria</a></li>
+ </ul></div>
+</div></nav>
+
+<!-- ===== FAIXA DE TÍTULO: foto de fundo com degradê. Trocar a foto: mude o url(...) abaixo ===== -->
+<div class="banner" style="--img:url(img/xco.jpg)"><div class="container"><h1>Calendário escolar</h1><p>Eventos e datas importantes.</p></div></div>
+
+<main><div class="container">
+
+<div class="row">
+ <div class="col-md-8">
+  <!-- Navegação do mês (botões só visuais). MUDE: o texto do mês -->
+  <div class="clearfix nav-mes"><button class="btn btn-default">&laquo;</button> <b class="mes-titulo">Dezembro 2026</b> <button class="btn btn-default">&raquo;</button></div>
+  <!-- ===== GRADE DO MÊS: cada <td> é um dia. Fundo rosado = hoje. A etiqueta vermelha (class="ev") é um evento ===== -->
+      <!-- ===== as data dessa porcaria ta tudo errado msm, dps algm tem q mudar===== -->
+  <table class="cal"><thead><tr><th>Dom</th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sáb</th></tr></thead><tbody>
+   <tr><td></td><td></td><td><b>1</b></td><td><b>2</b></td><td><b>3</b></td><td><b>4</b></td><td><b>5</b></td></tr>
+   <tr><td><b>6</b></td><td><b>7</b></td><td><b>8</b></td><td><b>9</b></td><td><b>10</b></td><td><b>11</b></td><td class="hoje"><b>12</b></td></tr>
+   <tr><td><b>13</b></td><td><b>14</b></td><td><b>15</b><span class="ev">Semana Tecnológica</span></td><td><b>16</b></td><td><b>17</b></td><td><b>18</b><span class="ev">Reunião de responsáveis</span></td><td><b>19</b></td></tr>
+   <tr><td><b>20</b><span class="ev">Encerramento</span></td><td><b>21</b></td><td><b>22</b></td><td><b>23</b></td><td><b>24</b></td><td><b>25</b></td><td><b>26</b></td></tr>
+   <tr><td><b>27</b></td><td><b>28</b></td><td><b>29</b></td><td><b>30</b></td><td><b>31</b></td><td></td><td></td></tr>
+  </tbody></table>
+ </div>
+ <!-- ===== LISTA LATERAL DE EVENTOS ===== -->
+ <div class="col-md-4"><h4>Todos os eventos</h4>
+  <div class="cardx hov evento"><span class="data">22/12/6767</span><br><b>Eventos presentes no mes atual e futuros</b></div>
+  <div class="cardx hov evento"><span class="data">22/12/6767</span><br><b>Eventos presentes no mes atual e futuros</b></div>
+  <div class="cardx hov evento"><span class="data">22/12/6767</span><br><b>Eventos presentes no mes atual e futuros</b></div>
+  <div class="cardx hov evento"><span class="data">22/12/6767</span><br><b>Eventos presentes no mes atual e futuros</b></div>
+  <div class="cardx hov evento"><span class="data">22/12/6767</span><br><b>Eventos presentes no mes atual e futuros</b></div>
+ </div>
+</div>
+</div></main>
+<!-- ===== RODAPÉ ===== -->
+<footer><div class="container"><div class="row">
+ <div class="col-sm-8"><h4>Etec Profª Ilza Nascimento Pintus</h4>São José dos Campos · SP<br>Protótipo didático V1.0</div>
+ <div class="col-sm-4"><h4>Aviso</h4>Ribeirinho Mente Fraca.</div>
+</div></div></footer>
+
+<!-- ===== BARRA DE ABAS DO CELULAR: só aparece em telas pequenas (aspecto de app) ===== -->
+<div class="appbar">
+ <a href="index.html"><span class="glyphicon glyphicon-home"></span>Início</a>
+ <a href="mural.html"><span class="glyphicon glyphicon-bullhorn"></span>Mural</a>
+ <a href="calendario.html" class="ativa"><span class="glyphicon glyphicon-calendar"></span>Agenda</a>
+ <a href="enquete.html"><span class="glyphicon glyphicon-stats"></span>Enquete</a>
+ <a href="secretaria.html"><span class="glyphicon glyphicon-question-sign"></span>Ajuda</a>
+</div>
+
+</body>
+</html>

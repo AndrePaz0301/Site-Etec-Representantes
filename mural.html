@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mural de avisos e notícias · Etec SJC</title>
+<!-- Fonte (Google Fonts) -->
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<!-- Bootstrap 3.2.0 (CSS) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.2.0/css/bootstrap.min.css">
+<!-- Nosso CSS: cores, cards, capa, calendário... -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ================================================================
+  PÁGINA: Mural  (mural.html)
+  ORDEM: topo > menu > faixa de título > conteúdo > rodapé > barra de abas (celular)
+  O QUE EDITAR AQUI: botões de categoria → FILTROS | cada aviso → CARD DE AVISO (copie o bloco para criar outro)
+  Procure os comentários com "===== NOME =====" para achar cada bloco.
+  Estilos (cores, tamanhos) ficam no style.css, não aqui.
+================================================================ -->
+
+<!-- ===== TOPO: faixa fina azul escuro acima do menu ===== -->
+<div class="topo"><div class="container">Centro Paula Souza · Governo do Estado de São Paulo<span class="pull-right hidden-xs">Protótipo V1.0</span></div></div>
+
+<!-- ===== MENU DE NAVEGAÇÃO: logo + links entre as páginas (repetido em todas as páginas) ===== -->
+<nav class="navbar navbar-default"><div class="container">
+ <div class="navbar-header">
+  <!-- Logo e nome da escola -->
+  <a class="navbar-brand" href="index.html"><span class="logo">E</span><span class="marca"><b>Etec SJC</b><small>Profª Ilza Nascimento Pintus</small></span></a>
+ </div>
+ <div class="navbar-collapse"><ul class="nav navbar-nav">
+  <li><a href="index.html">Início</a></li>
+  <li class="active"><a href="mural.html">Mural</a></li>
+  <li><a href="calendario.html">Calendário</a></li>
+  <li><a href="cursos.html">Cursos</a></li>
+  <li><a href="enquete.html">Enquete</a></li>
+  <li><a href="feedback.html">Feedback</a></li>
+  <li><a href="secretaria.html">Secretaria</a></li>
+ </ul></div>
+</div></nav>
+
+<!-- ===== FAIXA DE TÍTULO: foto de fundo com degradê. Trocar a foto: mude o url(...) abaixo ===== -->
+<div class="banner" style="--img:url(img/parque.jpg)"><div class="container"><h1>Mural de avisos e notícias</h1><p>Comunicados e notícias da escola.</p></div></div>
+
+<main><div class="container">
+
+<!-- ===== FILTROS E BUSCA (apenas visual, sem função) ===== -->
+<div class="row filtros">
+ <div class="col-sm-8"><button class="btn btn-sm btn-teal fil">Todos</button> <button class="btn btn-sm btn-default fil">Vestibulinho</button> <button class="btn btn-sm btn-default fil">Secretaria</button> <button class="btn btn-sm btn-default fil">Eventos</button> <button class="btn btn-sm btn-default fil">Cursos</button> </div>
+ <div class="col-sm-4"><input class="form-control" placeholder="Buscar aviso…"></div>
+</div>
+<!-- ===== GRADE DE AVISOS: 3 cards por linha no computador, 2 no tablet, 1 no celular ===== -->
+<div class="row">
+  <!-- CARD DE AVISO: foto + etiqueta de categoria + data + título + texto (copie este bloco para criar outro) -->
+  <div class="col-sm-6 col-md-4"><div class="cardx foto">
+   <div class="foto-img"><img src="img/Vestibulinho.jfif" alt=""><span class="chip Vestibulinho">Vestibulinho</span></div>
+   <div class="foto-corpo"><span class="data">02/09/2026</span><h4>Inscrições abertas para o Vestibulinho 2027</h4><p>Confira o edital, as datas e a taxa de inscrição do processo seletivo.</p></div>
+  </div></div>
+  <!-- CARD DE AVISO: foto + etiqueta de categoria + data + título + texto (copie este bloco para criar outro) -->
+  <div class="col-sm-6 col-md-4"><div class="cardx foto">
+   <div class="foto-img"><img src="img/parque.jpg" alt=""><span class="chip Secretaria">Rematrícula</span></div>
+   <div class="foto-corpo"><span class="data">07/12/2026</span><h4>Rematrícula 2027</h4><p>A partir de segunda, até o dia 11/12(Sexta-Feira).</p></div>
+  </div></div>
+  <!-- CARD DE AVISO: foto + etiqueta de categoria + data + título + texto (copie este bloco para criar outro) -->
+  <div class="col-sm-6 col-md-4"><div class="cardx foto">
+   <div class="foto-img"><img src="img/" alt=""><span class="chip Eventos">Livros</span></div>
+   <div class="foto-corpo"><span class="data">09/12/2026</span><h4>Entrega dos Livros</h4><p>Nesta quarta-feira será recolhido os livros de português e matemática dos primeiros e segundos anos.</p></div>
+  </div></div>
+  <!-- CARD DE AVISO: foto + etiqueta de categoria + data + título + texto (copie este bloco para criar outro) -->
+  <div class="col-sm-6 col-md-4"><div class="cardx foto">
+   <div class="foto-img"><img src="img/arvorismo.jpg" alt=""><span class="chip Secretaria">Eventos</span></div>
+   <div class="foto-corpo"><span class="data">14/12/2026</span><h4>2 Jornada Cultural</h4><p>Confraternização dos alunos e mostra Cultural</p></div>
+  </div></div>
+</div>
+</div></main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer><div class="container"><div class="row">
+ <div class="col-sm-8"><h4>Etec Profª Ilza Nascimento Pintus</h4>São José dos Campos · SP<br>Protótipo didático V1.0</div>
+ <div class="col-sm-4"><h4>Aviso</h4>Ribeirinho Mente Fraca.</div>
+</div></div></footer>
+
+<!-- ===== BARRA DE ABAS DO CELULAR: só aparece em telas pequenas (aspecto de app) ===== -->
+<div class="appbar">
+ <a href="index.html"><span class="glyphicon glyphicon-home"></span>Início</a>
+ <a href="mural.html" class="ativa"><span class="glyphicon glyphicon-bullhorn"></span>Mural</a>
+ <a href="calendario.html"><span class="glyphicon glyphicon-calendar"></span>Agenda</a>
+ <a href="enquete.html"><span class="glyphicon glyphicon-stats"></span>Enquete</a>
+ <a href="secretaria.html"><span class="glyphicon glyphicon-question-sign"></span>Ajuda</a>
+</div>
+
+</body>
+</html>
